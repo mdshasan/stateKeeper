@@ -10,35 +10,28 @@ The plugin is designed to help administrators understand what changed on a WordP
 
 ## Screenshots
 
-Replace the image paths below with screenshots captured from your own StateKeeper installation.
+<img width="1354" height="610" alt="live monitoring" src="https://github.com/user-attachments/assets/994271a4-c97e-4a36-8469-8448111181bf" />
+<img width="1362" height="550" alt="manage snapshots" src="https://github.com/user-attachments/assets/6d0a350a-b1ca-48e9-bd00-e6eb1100c494" />
+<img width="1363" height="564" alt="snapshot changes" src="https://github.com/user-attachments/assets/c090f4a7-7f22-41e4-a018-25628128c875" />
+
 
 ### StateKeeper dashboard
-
-![StateKeeper dashboard](assets/screenshots/statekeeper-dashboard.png)
 
 *Overview of monitoring status, latest snapshot, live findings, and recovery status.*
 
 ### Live change monitoring
 
-![Live monitoring](assets/screenshots/statekeeper-live-monitoring.png)
-
 *Changes detected between the latest snapshot baseline and the current site state.*
 
 ### Snapshot history and investigation
-
-![Snapshot history](assets/screenshots/statekeeper-snapshot-history.png)
 
 *Snapshot records, change summaries, and investigation details.*
 
 ### Recovery preview
 
-![Recovery preview](assets/screenshots/statekeeper-recovery-preview.png)
-
 *Review the files that can be restored or removed before running a recovery action.*
 
 ### Settings
-
-![StateKeeper settings](assets/screenshots/statekeeper-settings.png)
 
 *Configure snapshot frequency, retention, live monitoring, and email alerts.*
 
